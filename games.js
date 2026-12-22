@@ -10,11 +10,11 @@ const Load={async run(){const l=document.createElement('div');l.id='ld';l.innerH
 function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=document.createElement('div');c.className='cf';c.innerHTML=Array.from({length:44},()=>`<i style="left:${Math.random()*100}%;background:${pick(['#f3b93b','#16a3a8','#1657c9','#e0453d','#fff'])};animation-delay:${Math.random()*.5}s;--r:${Math.random()*900}deg"></i>`).join('');document.body.append(c);setTimeout(()=>c.remove(),2600)}
 const stars=n=>`<span class="sts" role="img" aria-label="${n} жұлдыз">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}">${ICON.star}</i>`).join('')}</span>`;
 const G={
- tas:{n:'Қамалға секір',s:'Дұрыс тасты бас, Ақылбот секіріп өтеді',ic:'bot',bg:'img/q1.jpg'},
- bayge:{n:'Керуен жолы',s:'Атпен секіріп, дұрыс сөзді жина',ic:'horse',bg:'img/q2.jpg'},
- qazan:{n:'Тайқазан',s:'Қазанды жылжытып, сөзді қағып ал',ic:'qz',bg:'img/q3.jpg'},
- jup:{n:'Қақпа жұптары',s:'Есіктерді ашып, жұбын тап',ic:'lock',bg:'img/q4.jpg'},
- soz:{n:'Секіргіш әріптер',s:'Әріптерден сөз құра',ic:'book',bg:'img/q4.jpg'}};
+ tas:{n:'Қамалға секір',s:'Дұрыс тасты бас, Ақылбот секіріп өтеді',ic:'bot',bg:'q1.jpg'},
+ bayge:{n:'Керуен жолы',s:'Атпен секіріп, дұрыс сөзді жина',ic:'horse',bg:'q2.jpg'},
+ qazan:{n:'Тайқазан',s:'Қазанды жылжытып, сөзді қағып ал',ic:'qz',bg:'q3.jpg'},
+ jup:{n:'Қақпа жұптары',s:'Есіктерді ашып, жұбын тап',ic:'lock',bg:'q4.jpg'},
+ soz:{n:'Секіргіш әріптер',s:'Әріптерден сөз құра',ic:'book',bg:'q4.jpg'}};
 ICON.qz='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200"><defs><linearGradient id="qzg" x1="0" x2="1"><stop offset="0" stop-color="#6d4a1c"/><stop offset=".35" stop-color="#e0ae55"/><stop offset="1" stop-color="#5a3a12"/></linearGradient></defs><path d="M78 176h44l14 18H64z" fill="url(#qzg)"/><path d="M14 70q0 108 86 108t86-108z" fill="url(#qzg)"/><ellipse cx="100" cy="70" rx="90" ry="22" fill="#8a5f22"/><ellipse cx="100" cy="70" rx="78" ry="15" fill="#2a1a06"/><path d="M30 104h140" stroke="#ffe2a0" stroke-width="5" stroke-dasharray="10 9" opacity=".8"/><circle cx="22" cy="104" r="13" fill="none" stroke="#e0ae55" stroke-width="7"/><circle cx="178" cy="104" r="13" fill="none" stroke="#e0ae55" stroke-width="7"/></svg>';
 const IMG={};['bot','horse','qz','star'].forEach(k=>{IMG[k]=new Image;IMG[k].src='data:image/svg+xml,'+encodeURIComponent(ICON[k].replace('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">'))});
 /* ойын қаңқасы: ереже → ойын → жұлдыз */
